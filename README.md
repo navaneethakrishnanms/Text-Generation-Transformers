@@ -31,7 +31,7 @@ The app uses **Gradio** for a clean web interface, allowing users to input a pro
 ## 📦 Installation
 
 1. **Clone the repository**
-```bash
+
 git clone <repo-url>
 cd <repo-folder>
 
